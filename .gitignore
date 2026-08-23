@@ -1,0 +1,46 @@
+# Ignore Word / Office Documents
+*.docx
+*.doc
+*.pptx
+*.xlsx
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Database
+*.db
+
+# Generated Training Data
+data/xray_training/
+
+# Deliverables (generated)
+deliverables/
+
+# Trained Model Files (large binary — keep in development branch only)
+backend/ml_models/*.joblib
+backend/ml_models/*.pth
+backend/ml_models/*.h5
+
+# Archive (legacy models — keep in development branch only)
+archive/
+
+# Artifacts (temporary build outputs)
+artifacts/
+
+# Node / Frontend
+node_modules/
+.vite/
+
+# IDE / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

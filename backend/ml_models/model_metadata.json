@@ -1,0 +1,51 @@
+{
+  "model_name": "Outbreak Risk Predictor (Random Forest)",
+  "version": "outbreak_rf_v1.0.0",
+  "algorithm": "RandomForestClassifier(n_estimators=150, max_depth=6)",
+  "features": [
+    "hospital_admissions",
+    "fever_count",
+    "cough_count",
+    "wastewater_signal",
+    "temperature",
+    "previous_cases",
+    "admissions_growth_rate",
+    "symptom_total",
+    "symptom_to_admission_ratio",
+    "fever_cough_ratio",
+    "wastewater_to_admission_ratio"
+  ],
+  "metrics": {
+    "accuracy": 0.9333,
+    "precision": 0.8,
+    "recall": 0.5714,
+    "f1_score": 0.6667,
+    "roc_auc": 0.9919,
+    "confusion_matrix": [
+      [
+        52,
+        1
+      ],
+      [
+        3,
+        4
+      ]
+    ]
+  },
+  "feature_importances": {
+    "cough_count": 0.2188,
+    "wastewater_signal": 0.1745,
+    "symptom_total": 0.1725,
+    "fever_count": 0.1369,
+    "hospital_admissions": 0.1044,
+    "previous_cases": 0.0879,
+    "admissions_growth_rate": 0.0421,
+    "symptom_to_admission_ratio": 0.0305,
+    "wastewater_to_admission_ratio": 0.013,
+    "fever_cough_ratio": 0.0113,
+    "temperature": 0.008
+  },
+  "train_samples": 240,
+  "test_samples": 60,
+  "updated_at": "2026-08-21T17:57:05.083737+00:00"
+}
